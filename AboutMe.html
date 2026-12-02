@@ -1,39 +1,66 @@
-<!DOCTYPE html>
-    <!-- 
-      - Name: Elstan Bultonsheen
-      - Date: 2/12/21
-      - Description: About Me page
-      -->
-      <html xmlns = "http://www.w3.org/1999/xhtml">
-        <head>
-            <meta charset="UTF-8" />
-            <link href="tstyle.css" rel="stylesheet" type="text/css" />
-            <title style = "text-align: center">About Me</title>
-        </head>
-          
-        <body>
-          
-        <table class = "table-border">
-            
-            <tr> <th><input id="button" type="button" onclick="window.location.href='index.html'"; value="Home" /></th> <th><input id="button" type="button" onclick="window.location.href='AboutMe.html'"; value="About Me" /></th> <!-- <th><a href= "education.html">Education</a></th> --> <th><input id="button" type="button" onclick="window.location.href='Projects.html'"; value="Projects" /></th> </tr>
-        </table>
-        <hr />
-        <div id="rectangle">
-        <h1 style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: xx-large; text-align: center; line-height: 0%; padding-top: 10px;">Elstan Bultonsheen</h1>
-        <p style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: medium; text-align: center;">(El-stin Bul-tuhn-sh-ee-n)</p>
-        </div>
-        <br />
-        <div style = "text-align: center;"><img src = "Me.jpg" alt = "A picture of Elstan" id = "photo-resize"></div>
-        <br />
-        <p style="font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; line-height: 1.5; font-size: medium; padding:25px; background-color: #BBBBBB;">I am an alumnus from NC State now working at Freddie Mac as an Agile Development Associate. While at NC State, I majored in Computer Science and led a few different organizations on campus (Chi Alpha, SolarPack, STARS Computing Corps, Penn State FiERCE), all of which helped me in my ongoing pursuit of what it is I want to do in life. I now walk into the uncharted waters of industry, taking with me what I have learned throughout life and looking forward to the potential that is to come.</p>
-        
-        <div style = "text-align: center;"><object type="application/pdf" data="Resume.pdf" width="900" height="1100"></object></div>
-                
-        <p style="text-align: center; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"><em>"Life's about taking chances, making moves <br/>
-            Not about what you did, it's what you do <br/>
-            Build on what you got and learn from what you lose <br/>
-            And never let people distract you from being you"</em> - ИF</p>
-        </body>
-      
-    </html>
-      
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn about Elstan Bultonsheen's computer science background and experience in data engineering and enterprise technology.">
+  <meta name="theme-color" content="#08111f">
+  <title>About Me | Elstan Bultonsheen</title>
+  <link rel="stylesheet" href="tstyle.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Elstan Bultonsheen home">
+      <img src="Logo.png" alt="">
+      <span>ELSTAN BULTONSHEEN</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="AboutMe.html">About</a>
+      <a href="Projects.html">Projects</a>
+      <a href="Education.html">Education</a>
+      <a href="Interests.html">Interests</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero"><div class="container"><span class="eyebrow">A little about me</span><h1>Curious by nature.<br>Engineer by practice.</h1><p>My background combines computer science, cybersecurity, enterprise data integration, and a continued interest in learning new technologies.</p></div></section>
+<section class="section"><div class="container profile-layout">
+  <div><img class="profile-image" src="Me.jpg" alt="Elstan Bultonsheen"></div>
+  <div class="prose">
+    <h2>Elstan Bultonsheen</h2>
+    <p>I am a North Carolina State University alumnus with a degree in Computer Science and a concentration in Cybersecurity. My professional experience includes ETL development and enterprise data integration, where I work with technologies that support reliable data movement, processing, and orchestration.</p>
+    <p>My technical toolkit includes Informatica IICS, Qlik CDC, AWS EC2 and EMR, Snowflake, and Control-M. I have also worked on automating configuration creation through predefined logic. Outside of production work, I continue to explore AI-assisted development and machine learning through academic and personal projects.</p>
+    <p>I enjoy understanding how systems fit together, finding ways to reduce repetitive work, and building solutions that are practical to maintain.</p>
+    <div class="pills"><span class="pill">Data engineering</span><span class="pill">Cybersecurity foundation</span><span class="pill">Cloud technologies</span><span class="pill">Automation</span><span class="pill">Continuous learning</span></div>
+  </div>
+</div></section>
+<section class="section alt"><div class="container"><div class="section-head"><span class="eyebrow">Technology stack</span><h2>Tools I work with</h2><p>Grouped by the role they play in data and software environments.</p></div>
+  <div class="grid-2">
+    <article class="card"><h3>Data integration & movement</h3><p>Informatica Intelligent Cloud Services (IICS), Qlik Change Data Capture (CDC)</p></article>
+    <article class="card"><h3>Cloud & data platforms</h3><p>AWS EC2, AWS EMR, Snowflake</p></article>
+    <article class="card"><h3>Scheduling & orchestration</h3><p>Control-M and automated workflow coordination</p></article>
+    <article class="card"><h3>AI & development tools</h3><p>Kiro, ChatGPT, Cursor, and other AI coding agents; machine learning exploration through academic and personal projects</p></article>
+  </div>
+</div></section>
+<section class="section"><div class="container card resume-panel"><div><h2 style="margin-bottom:8px">Résumé</h2><p class="muted" style="margin:0">For a concise overview of my experience and qualifications.</p></div><a class="button primary" href="Elstan_Bultonsheen_Resume.pdf" target="_blank" rel="noopener">View résumé PDF ↗</a></div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-row">
+    <div>
+      <strong>Elstan Bultonsheen</strong>
+      <div class="small">Data Engineering · Cloud · Automation</div>
+    </div>
+    <div class="social-links">
+      <a href="mailto:elstanbultonsheen@gmail.com"><img src="gmail.png" alt="">Email</a>
+      <a href="https://www.linkedin.com/in/elstan-bultonsheen/" target="_blank" rel="noopener noreferrer"><img src="linkedin.png" alt="">LinkedIn</a>
+      <a href="https://github.com/elstanb" target="_blank" rel="noopener noreferrer"><img src="github.png" alt="">GitHub</a>
+    </div>
+    <div class="small">© <span id="year">2026</span> Elstan Bultonsheen</div>
+  </div>
+</footer>
+</body>
+</html>

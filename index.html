@@ -1,41 +1,99 @@
-<!DOCTYPE html>
-    <!--
-      -Name: Elstan Bultonsheen
-      -Date: 11/24/20
-      -Description: Website Testing Home Page
-      -->
-      <html xmlns="http://www.w3.org/1999/xhtml">
-      <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link href="tstyle.css" rel="stylesheet" type="text/css" />
-        <title style = "text-align: center">Home</title>
-      </head>
-    
-    <body>
-    
-    
-    <!-- Table for navigation -->
-    <table class = "table-border">
-        <tr> <th><input id="button" type="button" onclick="window.location.href='index.html'"; value="Home" /></th> <th><input id="button" type="button" onclick="window.location.href='AboutMe.html'"; value="About Me" /></th> <!-- <th><a href= "education.html">Education</a></th> --> <th><input id="button" type="button" onclick="window.location.href='Projects.html'"; value="Projects" /></th> </tr>
-    </table>
-    <hr />
-    
-    <section>
-    
-    <!-- Paragraphs discussing the purpose of this website -->
-    <div id = "purpose">
-        <h1>Purpose</h1>
-        <p style="font-size: larger;"> This website is written entirely in HTML along with CSS, for the styling, 
-            to share information about me, my projects, and my life. <br /><br /> Images used and applications shown are all created by me through the use of
-            Microsoft Powerpoint, Eclipse IDE, and Visual Studio Code. </p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Elstan Bultonsheen, showcasing data engineering, cloud, automation, projects, and professional background.">
+  <meta name="theme-color" content="#08111f">
+  <title>Home | Elstan Bultonsheen</title>
+  <link rel="stylesheet" href="tstyle.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Elstan Bultonsheen home">
+      <img src="Logo.png" alt="">
+      <span>ELSTAN BULTONSHEEN</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="AboutMe.html">About</a>
+      <a href="Projects.html">Projects</a>
+      <a href="Education.html">Education</a>
+      <a href="Interests.html">Interests</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Technology · Data · Engineering</span>
+      <h1>Engineering data.<br><span style="color:var(--accent-2)">Building solutions.</span></h1>
+      <p class="lead">I build and support data integration solutions, automate enterprise workflows, and work across cloud-based data platforms to turn complex technical requirements into reliable outcomes.</p>
+      <div class="button-row">
+        <a class="button primary" href="Projects.html">Explore my projects <span aria-hidden="true">↗</span></a>
+        <a class="button" href="Elstan_Bultonsheen_Resume.pdf" target="_blank" rel="noopener">View résumé</a>
+      </div>
+      <div class="pills">
+        <span class="pill">Informatica IICS</span><span class="pill">Qlik CDC</span>
+        <span class="pill">AWS EC2 / EMR</span><span class="pill">Snowflake</span>
+        <span class="pill">Control-M</span><span class="pill">AI-assisted development</span>
+      </div>
     </div>
-        <img src = "Logo.png" id = "logo" >
-    </section>
-    <p style = "font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;" id = "contact"> <b>Elstan Bultonsheen</b><br/>
-        <div style = "text-align: center;">
-        <a href="mailto:elstanbultonsheen@gmail.com"><img src = gmail.png id="contactimg"><a><a href="https://www.linkedin.com/in/elstan-bultonsheen/" target = "_blank"><img src = linkedin.png id="contactimg"><a></a>
-        <a href="https://github.com/elstanb" target = "_blank"><img src = github.png id="contactimg"></a><a href="https://www.instagram.com/elsty123/?hl=en" target = "_blank"><img src = instagram.png id="contactimg"><a></a></p>
-        </div>
-    </body>
-    
+    <div class="hero-photo"><img src="Me.jpg" alt="Portrait of Elstan Bultonsheen"></div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">What I work on</span>
+      <h2>Connecting systems. Simplifying complexity.</h2>
+      <p>My work spans enterprise data integration, cloud data processing, workflow orchestration, and practical automation.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card"><div class="card-icon">◈</div><h3>Data integration</h3><p>Building and supporting data movement and change-data-capture workflows with enterprise integration platforms.</p></article>
+      <article class="card"><div class="card-icon">☁</div><h3>Cloud data platforms</h3><p>Working with AWS infrastructure and scalable data environments, including EC2, EMR, and Snowflake.</p></article>
+      <article class="card"><div class="card-icon">⌘</div><h3>Automation & orchestration</h3><p>Using predefined logic and orchestration tools to streamline configuration and recurring operational processes.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Selected work</span>
+      <h2>Projects and practical experience</h2>
+      <p>A mix of enterprise-oriented technical capabilities, collaborative software projects, and academic work.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card project-card"><img src="redfish.png" alt="Redfish integration project"><div class="project-copy"><div class="project-meta">Cybersecurity integration · Python</div><h3>Redfish integration to XSOAR</h3><p>Collaborative project integrating DMTF Redfish functionality into a cybersecurity orchestration platform.</p><a class="inline-link" href="Projects.html">View project details →</a></div></article>
+      <article class="card project-card"><img src="iTrust2.png" alt="iTrust2 medical records application"><div class="project-copy"><div class="project-meta">Web application · AngularJS · SQL</div><h3>iTrust2 billing feature</h3><p>Contributed front-end billing views and supported API and database issue resolution.</p><a class="inline-link" href="Projects.html">View project details →</a></div></article>
+      <article class="card project-card"><img src="BeLive.PNG" alt="BeLive application project"><div class="project-copy"><div class="project-meta">Application concept · Java</div><h3>BeLive</h3><p>A developing application concept focused on helping users find relevant health information and treatment resources.</p><a class="inline-link" href="Projects.html">View project details →</a></div></article>
+    </div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="container card resume-panel">
+    <div><span class="eyebrow">Next step</span><h2 style="margin:10px 0 6px">Want the full picture?</h2><p class="muted" style="margin:0">Explore my background, education, and project work—or view my résumé.</p></div>
+    <div class="button-row" style="margin:0"><a class="button" href="AboutMe.html">About me</a><a class="button primary" href="Elstan_Bultonsheen_Resume.pdf" target="_blank" rel="noopener">Download résumé ↓</a></div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-row">
+    <div>
+      <strong>Elstan Bultonsheen</strong>
+      <div class="small">Data Engineering · Cloud · Automation</div>
+    </div>
+    <div class="social-links">
+      <a href="mailto:elstanbultonsheen@gmail.com"><img src="gmail.png" alt="">Email</a>
+      <a href="https://www.linkedin.com/in/elstan-bultonsheen/" target="_blank" rel="noopener noreferrer"><img src="linkedin.png" alt="">LinkedIn</a>
+      <a href="https://github.com/elstanb" target="_blank" rel="noopener noreferrer"><img src="github.png" alt="">GitHub</a>
+    </div>
+    <div class="small">© <span id="year">2026</span> Elstan Bultonsheen</div>
+  </div>
+</footer>
+</body>
 </html>

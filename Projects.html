@@ -1,129 +1,57 @@
-<!--
-  - Name: Elstan Bultonsheen
-  - Date: 8/04/2021
-  - Description: This page will display the projects I have been working on
-  -->
-  
-  <html xmlns = "http://www.w3.org/1999/xhtml">
-    <head>
-        <meta charset="UTF-8" />
-        <link href="tstyle.css" rel="stylesheet" type="text/css" />
-        <title style = "text-align: center">Projects</title>
-    </head>
-    <body>
-        <!-- The menu to navigate pages -->
-        <table class = "table-border">
-            <tr> <th><input id="button" type="button" onclick="window.location.href='index.html'"; value="Home" /></th> <th><input id="button" type="button" onclick="window.location.href='AboutMe.html'"; value="About Me" /></th> <!-- <th><a href= "education.html">Education</a></th> --> <th><input id="button" type="button" onclick="window.location.href='Projects.html'"; value="Projects" /></th> </tr>
-        </table>
-        <hr />
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected software, cybersecurity, and application projects by Elstan Bultonsheen.">
+  <meta name="theme-color" content="#08111f">
+  <title>Projects | Elstan Bultonsheen</title>
+  <link rel="stylesheet" href="tstyle.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Elstan Bultonsheen home">
+      <img src="Logo.png" alt="">
+      <span>ELSTAN BULTONSHEEN</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="AboutMe.html">About</a>
+      <a href="Projects.html">Projects</a>
+      <a href="Education.html">Education</a>
+      <a href="Interests.html">Interests</a>
+    </nav>
+  </div>
+</header>
+<main>
 
-        <div class="titleContainer">
-            <button onclick="plusDivs(-1)" style="float: left;"><b><</b></button>
-            <button onclick="plusDivs(+1)"style="float: right;"><b>></b></button>
-            <h1 class="titles">Calculator</h1>
-            <h1 class="titles">BeLive</h1>
-            <h1 class="titles">Clippy's Revenge</h1>
-            <h1 class="titles">iTrust2 Website</h1>
-            <h1 class="titles">Redfish Integration to XSOAR</h1>
-        </div>
-        <div class="displayContainer">
-            <img class="images" src="Calculator.PNG">
-            <img class="images" src="BeLive.PNG">
-            <img class="images" src="ClippysRevenge.PNG">
-            <img class="images" src="iTrust2.png">
-            <img class="images" src="redfish.png">
-        </div>
-        <div class="textContainer">
-            <p class="texts"> <b>Language:</b> Java <br/> <b>Timeline:</b> 2020 - 2021 <br/> 
-                <b>Code Repository</b> <a href = https://github.com/elstanb/portfolio/tree/main/Calculator target = "_blank">https://github.com/elstanb/portfolio/tree/main/Calculator</a> <br/> <br/>
-                This calculator is an attempt to recreate 
-                the Windows calculator. This was my first experience in coding 
-                a graphical user interface (GUI) using the Java Abstract 
-                Window Toolkit. The program currently still has bugs but is able 
-                to perform simple operations. </p>
-            <p class="texts"> <b>Language:</b> Java <br/> <b>Timeline:</b> 2020 - Current <br/> 
-                <b>Code Repository</b> <a href = https://github.com/elstanb/portfolio/tree/main/BeLive target = "_blank">https://github.com/elstanb/portfolio/tree/main/BeLive</a> <br/> <br/>
-                This application is a big project that is still in the works but 
-                was invented with the hope that it will make life easier for those who 
-                are less fortunate to have the tools that we do today in our society. 
-                This application  provides the medical attention for people who are in 
-                areas with no doctors or lack of trust in the medical system in their society. 
-                Therefore this application will act as a doctor or help guide the patient 
-                on a path to curing or temporarily easing pain in the area of need. This will be 
-                done through a database storing medical information relevant to the geographical 
-                location where the person is. The program prompts for their name and other 
-                revelant information, if they would like to provide it, and then asks them to 
-                select the area on the body where the pain is and then provide an explanation 
-                of what the issue is and symptoms. From this information the application will 
-                searching through the database, which is stored locally in the application. Then
-                the application will list a table of multiple treatments that the user can find 
-                in their area. If the user chooses to double click on the treatments shown in the 
-                table more information regarding how to apply the treament in detail will be provided. 
-                Many other features are yet to be added but the current design runs as a template with 
-                dummy information.</p>
-            <p class="texts"> <b>Language:</b> C# <br/> <b>Timeline:</b> 2021 <br/> 
-                <b>Code Repository</b> <a href = https://globalgamejam.org/2021/games/clippys-revenge-4-0 target = "_blank">https://globalgamejam.org/2021/games/clippys-revenge-4-0</a> <br/> <br/>
-                This is a project that I worked on along side two very good
-                video game designers in the Imangi Global Game Jam 2021. In this
-                Global Game Jam we were given 48 hours to develop a game based on 
-                the theme of Lost & Found. They created most of the game and I 
-                attempted to create the task that I was given but as this was a
-                timed event my addition was not able to be added in time due to
-                compatability issues. This Game Jam taught me a lot about C#
-                and the game development application Unity. </p>
-            <p class="texts"> <b>Language:</b> HMTL, AngularJS, SQL <br/> <b>Timeline:</b> 2022 <br/> 
-                <b>Code Repository</b> <a href = https://github.ncsu.edu/engr-csc326-spring2022/csc326-TP-214-4/tree/main/iTrust2 target = "_blank">https://github.ncsu.edu/engr-csc326-spring2022/csc326-TP-214-4/tree/main/iTrust2</a> <br/> <br/>
-                This is a project that I worked on along side five other
-                computer science students. We introduced a new billing
-                functionality to the iTrust2 Medical Recording System. I
-                worked specifically on the front-end creating the view bills
-                page for both the patient and the billing staff member. I also
-                helped to fix issues with the backend API and SQL database. 
-                Through this project I learned how to work togethe rwith a large 
-                group of computer scientists and furthered my knowledge with 
-                AngularJS and SQL. </p>
-            <p class="texts"> <b>Language:</b> Python <br/> <b>Timeline:</b> 2023 <br/>
-                <b>Code Repository</b> <a href = https://github.ncsu.edu/engr-csc-sdc/2023SpringTeam16-Truist/tree/main/Redfish target = "_blank">https://github.ncsu.edu/engr-csc-sdc/2023SpringTeam16-Truist/tree/main/Redfish</a> <br/> <br/>
-                This is a project that I worked on along side four other
-                computer science students. We expanded upon the current cybersecurity
-                tools that the Truist cybersecurity team was using in there XSOAR common
-                platform. In this project I worked on a subteam for a specific cybersecurity
-                tool that Truist wanted integrated to there system which was DMTF Redfish.
-                This tool needed to be integrated to the system with specific functionality
-                defined by our sponsor with Truist. The functionalities that they wanted
-                were specific to account management in there system: reset user password, 
-                revoke privilege, and list all users on the system. This functionality
-                was created and properly integrated into the XSOAR system and will be 
-                incorporated into the open source community.</p>
-            
-        </div>
-        
-        <script>
-            //Updated code but credit from https://www.w3schools.com/w3css/w3css_slideshow.asp
-            var slideIndex = 1;
-            showDivs(slideIndex);
+<section class="page-hero"><div class="container"><span class="eyebrow">Selected work</span><h1>Projects</h1><p>Projects that reflect my experience learning new technologies, collaborating across teams, and solving technical problems. Some are academic or prototype work; each is labeled accordingly.</p></div></section>
+<section class="section"><div class="container">
+  <div class="grid-2">
+    <article class="card project-card"><img src="redfish.png" alt="Redfish integration to XSOAR project"><div class="project-copy"><div class="project-meta">2023 · Collaborative cybersecurity project</div><h3>Redfish integration to XSOAR</h3><p><strong>Technologies:</strong> Python, DMTF Redfish, Cortex XSOAR</p><p>Worked with a team of computer science students on integrating DMTF Redfish capabilities into Truist's cybersecurity orchestration environment. The work focused on account-management functions including resetting user passwords, revoking privileges, and listing system users.</p><a class="inline-link" href="https://github.ncsu.edu/engr-csc-sdc/2023SpringTeam16-Truist/tree/main/Redfish" target="_blank" rel="noopener">Project repository ↗</a></div></article>
+    <article class="card project-card"><img src="iTrust2.png" alt="iTrust2 medical records application"><div class="project-copy"><div class="project-meta">2022 · Academic team project</div><h3>iTrust2 billing functionality</h3><p><strong>Technologies:</strong> HTML, AngularJS, SQL</p><p>Collaborated with five computer science students to add billing functionality to the iTrust2 medical records system. My primary contribution was the front-end “view bills” experience for patients and billing staff, alongside support for backend API and SQL database issues.</p><a class="inline-link" href="https://github.ncsu.edu/engr-csc326-spring2022/csc326-TP-214-4/tree/main/iTrust2" target="_blank" rel="noopener">Project repository ↗</a></div></article>
+    <article class="card project-card"><img src="BeLive.PNG" alt="BeLive application interface"><div class="project-copy"><div class="project-meta">2020–ongoing concept · Java</div><h3>BeLive</h3><p><strong>Technologies:</strong> Java</p><p>An application concept intended to help people in areas with limited access to medical resources find relevant health information and nearby treatment options. The existing prototype established an initial application flow and interface using sample information.</p><a class="inline-link" href="https://github.com/elstanb/portfolio/tree/main/BeLive" target="_blank" rel="noopener">Project repository ↗</a></div></article>
+    <article class="card project-card"><img src="ClippysRevenge.PNG" alt="Clippy's Revenge game"><div class="project-copy"><div class="project-meta">2021 · Game jam · C#</div><h3>Clippy's Revenge</h3><p><strong>Technologies:</strong> C#, Unity</p><p>Participated in a 48-hour Global Game Jam with two game designers. The team created a game around the theme “Lost & Found.” The experience provided practical exposure to C# and Unity, as well as the constraints of rapid collaborative development.</p><a class="inline-link" href="https://globalgamejam.org/2021/games/clippys-revenge-4-0" target="_blank" rel="noopener">Global Game Jam page ↗</a></div></article>
+    <article class="card project-card"><img src="Calculator.PNG" alt="Java calculator project"><div class="project-copy"><div class="project-meta">2020–2021 · Personal learning project</div><h3>Calculator</h3><p><strong>Technologies:</strong> Java, Abstract Window Toolkit (AWT)</p><p>A learning project to recreate the Windows calculator experience. It was my first exploration of building a graphical user interface with Java AWT and implementing basic arithmetic operations.</p><a class="inline-link" href="https://github.com/elstanb/portfolio/tree/main/Calculator" target="_blank" rel="noopener">Project repository ↗</a></div></article>
+  </div>
+</div></section>
+<section class="section alt"><div class="container card"><span class="eyebrow">Professional focus</span><h2 style="margin-top:12px">Enterprise data engineering</h2><p class="muted">In addition to the projects above, my professional work has involved enterprise data integration and change-data-capture workflows, cloud-based data processing, Snowflake, Control-M orchestration, and configuration automation. These capabilities are best discussed in the context of the relevant role and project requirements.</p></div></section>
 
-            function plusDivs(n) {
-                showDivs(slideIndex += n);
-            }
-
-            function showDivs(n) {
-                var i;
-                var images = document.getElementsByClassName("images");
-                var titles = document.getElementsByClassName("titles");
-                var texts = document.getElementsByClassName("texts");
-                if (n > images.length) {slideIndex = 1}
-                if (n < 1) {slideIndex = images.length} ;
-                for (i = 0; i < images.length; i++) {
-                    images[i].style.display = "none";
-                    titles[i].style.display = "none";
-                    texts[i].style.display = "none";
-                }
-                images[slideIndex-1].style.display = "block";
-                titles[slideIndex-1].style.display = "block";
-                texts[slideIndex-1].style.display = "block";
-            }
-        </script>
-        
-    </body>
-  </html>
+</main>
+<footer class="site-footer">
+  <div class="container footer-row">
+    <div>
+      <strong>Elstan Bultonsheen</strong>
+      <div class="small">Data Engineering · Cloud · Automation</div>
+    </div>
+    <div class="social-links">
+      <a href="mailto:elstanbultonsheen@gmail.com"><img src="gmail.png" alt="">Email</a>
+      <a href="https://www.linkedin.com/in/elstan-bultonsheen/" target="_blank" rel="noopener noreferrer"><img src="linkedin.png" alt="">LinkedIn</a>
+      <a href="https://github.com/elstanb" target="_blank" rel="noopener noreferrer"><img src="github.png" alt="">GitHub</a>
+    </div>
+    <div class="small">© <span id="year">2026</span> Elstan Bultonsheen</div>
+  </div>
+</footer>
+</body>
+</html>
