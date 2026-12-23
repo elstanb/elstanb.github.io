@@ -56,7 +56,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
   color: var(--text); font-weight: 700;
 }
 .menu-toggle summary::-webkit-details-marker { display: none; }
-.menu-toggle summary::before { content: "☰"; margin-right: 8px; color: var(--accent); }
+.menu-toggle summary::before { content: "â˜°"; margin-right: 8px; color: var(--accent); }
 .mobile-nav {
   position: absolute; top: calc(100% + 10px); right: 0; min-width: 205px;
   display: grid; padding: 9px; gap: 3px; background: var(--surface);
@@ -226,3 +226,24 @@ p { margin: 0 0 16px; }
   height: auto;
   object-fit: contain;
 }
+
+/* V7 race-history components */
+.race-summary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:28px 0 20px; }
+.race-summary &gt; div { padding:20px 22px; border:1px solid var(--line); border-radius:14px; background:var(--surface); }
+.race-summary strong { display:block; color:var(--accent-hover); font-size:clamp(1.5rem,3vw,2rem); line-height:1.1; letter-spacing:-.04em; }
+.race-summary span { display:block; color:var(--muted); margin-top:7px; font-size:.9rem; }
+.race-note { margin-bottom:34px; }
+.race-year { margin-top:36px; }
+.race-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+.race-card { min-width:0; padding:20px; border:1px solid var(--line); border-radius:14px; background:var(--surface); box-shadow:var(--shadow); }
+.race-card-top,.race-card-bottom { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+.race-kind { color:var(--accent); font-size:.72rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.race-date,.race-card-bottom { color:var(--muted); font-size:.85rem; }
+.race-card h3 { margin:12px 0 17px; }
+.race-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.race-metrics strong { display:block; font-size:1.35rem; letter-spacing:-.03em; font-variant-numeric:tabular-nums; }
+.race-metrics span { color:var(--muted); font-size:.78rem; }
+.race-card-bottom { border-top:1px solid var(--line); margin-top:16px; padding-top:12px; }
+.race-card-bottom a { font-weight:750; }
+@media (max-width:620px) { .race-summary { grid-template-columns:1fr 1fr; } .race-grid { grid-template-columns:1fr; } }
+</pre></body></html>
